@@ -44,23 +44,24 @@ public class Order_app  {
 		if(ref.user_login()) {
 		
 		while(b) {
-		
-			System.out.println(YELLOW+"\n===================\nChoose the Hotels 🏨\n==================="+RESET);
-		System.out.println(CYAN+"\n    1.KFC 🍗\n    \n    2.McDonald's 🍔\n    \n    3.Domino's 🍕\n    \n    4.cart 🛒\n    \n    5.Bill Generator 🧾\n    \n    6.Exit 🛑"+RESET);
-		
-		System.out.print("\nEnter the choice : ");
-		int user_hotel=sc.nextInt();
-		
-		switch(user_hotel) {
-		
-		case 1:{      
-			
-			 if (orderplaced) {
-                 System.out.println("Order already placed. You cannot place another order.");
-                 break;
-             }
-			
-			while(true) {
+
+			System.out.println(YELLOW+"\n===================\nChoose the Restaurants 🏪\n==================="+RESET);
+			System.out.println(CYAN+"\n    1.KFC - Fried Chicken 🍗\n    \n    2.McDonald's - Burgers 🍔\n    \n    3.Domino's - Pizza 🍕\n    \n    4.Shopping Cart 🛒\n    \n    5.Generate Bill 🧾\n    \n    6.Logout 🛑"+RESET);
+
+			System.out.print("\nEnter your choice: ");
+			int user_hotel=sc.nextInt();
+
+			switch(user_hotel) {
+
+				case 1:{
+
+					if (orderplaced) {
+						System.out.println(RED + "⚠️ Order already placed! You cannot place another order." + RESET);
+						break;
+					}
+
+
+					while(true) {
 				System.out.println(PURPLE+"\n***** Welcome to KFC 🍗 *****"+RESET);
 			System.out.println(YELLOW+" \n====================\nchoose the menu\n===================="+RESET);
 			System.out.println();
